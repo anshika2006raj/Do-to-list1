@@ -268,3 +268,10 @@ window.onload = function () {
     checkExpiredTasks();
     sortTasks();
 };
+
+localStorage.clear(); // WARNING: removes all keys for this origin
+taskList.innerHTML = "";
+saveTasks();
+updateCounter();
+updateProgress();
+showToast("All local storage cleared ⚠️");
